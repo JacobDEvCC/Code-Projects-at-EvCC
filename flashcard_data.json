@@ -1,0 +1,105 @@
+
+{
+    "flashcard_data": [
+        {
+            "Category": "Chapter 1: Gen Intro",
+            "Question": "What is an Algorithm?",
+            "Answer": "A set of instructions for solving a problem."
+        },
+        {
+            "Category": "Chapter 2.4: Variables",
+            "Question": "What are Assignment Statements?",
+            "Answer": "Creates new variables and also gives them \n values to refer to."
+        },
+        {
+            "Category": "Chapter 1: Gen Intro",
+            "Question": "What is a Syntax Error?",
+            "Answer": "An error in the rules of the programming language."
+        },
+        {
+            "Category": "Chapter 1: Gen Intro",
+            "Question": "What is a Runtime Error?",
+            "Answer": "An error that occurs while the program is running."
+        },
+        {
+            "Category": "Chapter 3: Debugging Interlude",
+            "Question": "What is a ParseError?",
+            "Answer": "An error in the syntax of the code."
+        },
+        {
+            "Category": "Chapter 3: Debugging Interlude",
+            "Question": "What is a TypeError?",
+            "Answer": "Error when you try to combine two objects \n of incompatible types."
+        },       
+        {
+            "Category": "Chapter 5: Python Modules",
+            "Question": "What is a Module?",
+            "Answer": "A file containing Python definitions and \n statements for use in other programs."
+        },        
+        {
+            "Category": "Chapter 1: Gen Intro Hardware",
+            "Question": "What is a Semantic Error?",
+            "Answer": "An error in what you intended for the code to do."
+        },
+        {
+            "Category": "Chapter 7.2: Logical Operators",
+            "Question": "What is the difference between = and == in python?",
+            "Answer": "= sets varibale to a value, \n == checks if variable is set to a value."
+        },
+        {
+            "Category": "Chapter 6.3: Unit Testing",
+            "Question": "What is a Unit Test?", 
+            "Answer": "An automatic procedure used to validate units of \n code that are working properly."
+        },
+        {
+            "Category": "Chapter 5.4: The Random Module",
+            "Question": "What does randrange() do?",
+            "Answer": "It generates an integer between its higher \n and lower arguments, inclusive of the lower \n and exclusive of the higher. \n Using the same semnantics as range."
+        },
+        {
+            "Category": "Chapter 6.1 Functions",
+            "Question": "What is a parameter?",
+            "Answer": "Parameters specify what information the \n function needs in order to work."
+        },
+        {
+            "Category": "Chapter 9.7: The Slice Operator",
+            "Question": "What is a slice?",
+            "Answer": "A substring of a string is a slice."
+        },
+        {
+            "Category": "Chapter 8.8: The other uses of while",
+            "Question": "What is a sentinel value?",
+            "Answer": "A value to indicate the end of the loop."
+        },
+        {
+            "Category": "Chapter 14.1 Web Applications",
+            "Question": "What is the difference between \n Client and Server Side?",
+            "Answer": "Client-side is based on the user's\n side and your own machine. \n Whereas, Server-side is based \n on sending to the server computer."
+        },
+        {
+            "Category": "Chapter 12.1: Dictionaries",
+            "Question": "What is a Dictionary?",
+            "Answer": "A kind of collection, built-in mapping."
+        },
+        {
+            "Category": "Chapter 13.5: Standard Exceptions",
+            "Question": "What is a Standard Exception?",
+            "Answer": "Base class for all built-in exceptions, \n except the StopIteration and System Exit."
+        },
+        {
+            "Category": "Chapter 15.1: Graphical User Interfaces",
+            "Question": "What is a GUI?",
+            "Answer": "An Interface that takes inputs from the user \n and displays them graphically."
+        },
+        {
+            "Category": "Chapter 16.1: Recursion",
+            "Question": "What is Recursion?",
+            "Answer": "A method of solving problems that involves \n breaking a problem down into smaller steps until \n its small enough that it can be understood."
+        },
+        {
+            "Category": "Chapter 17.1: Object-Oriented Programming",
+            "Question": "What are objects?",
+            "Answer": "It contains both data and functionality together. "
+        }
+    ]
+}
